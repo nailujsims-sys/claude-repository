@@ -117,6 +117,20 @@ Reuse these before inventing anything:
 
 Layout is mobile-first (~390px), capped at `max-width: 430px` (`.app-frame`).
 
+## Working with unslop
+
+New parts of the app also go through `.claude/skills/unslop/SKILL.md` (slop
+audit, direction, nine passes). Where it disagrees with this skill, **this skill
+wins**: mobile frame over desktop proportions, springs and interruptibility over
+one easing curve, `tailwind.config.js` over `unslop/references/tokens.md`. The
+precedence rules are in `CLAUDE.md` → "unslop — visual quality pass".
+
+## Visual direction
+
+*Not set yet.* The initial unslop overhaul fills in its five lines here
+(product, character, world, moments, signature). Every later unslop run works
+against them instead of inventing a new direction.
+
 ## Definition of Done — UX/UI
 
 A feature is not done because it works. Verify:
