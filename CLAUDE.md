@@ -81,6 +81,32 @@ Non-negotiables, so they apply even before the skill is loaded:
 If a task conflicts with these rules, say so and propose the smallest coherent
 change — do not silently widen the scope.
 
+### unslop — visual quality pass
+
+[`.claude/skills/unslop/SKILL.md`](.claude/skills/unslop/SKILL.md) (by Damir
+Sokolovsky, CC BY 4.0, from `heydamir/unslop` @ `7b01aa9`; keep the credit and
+`LICENSE`) is used **whenever a new part of the app is designed** and for the
+initial visual overhaul. It supplies the method: slop audit, direction, the nine
+passes, its checklist. Load it together with `product-design-system`.
+
+Precedence when they disagree — **`product-design-system` wins**:
+
+- **Layout:** the mobile frame (~390px, `.app-frame` max 430px) stays. unslop's
+  desktop app proportions (sidebar 240–280, content to 1440+) do not apply.
+- **Motion and interaction:** springs for direct manipulation, interruptibility
+  and press/release/cancel stay. unslop's single easing curve applies to plain
+  state changes only.
+- **Tokens:** values live in `tailwind.config.js`. unslop's `tokens.md` is a
+  starting point, never a second token set.
+- **Out of scope stays out:** no glass, no sounds, no haptics; no image
+  generation and no story video unless the user asks.
+
+**Direction is set once.** The initial overhaul (explicitly requested, so Rule 0
+does not block it) sets the direction and may change tokens; record it in
+`product-design-system` → "Visual direction". Every later run audits and passes
+**against that recorded direction** and does not invent a new one, new tokens
+or a new font unless the user asks.
+
 ## Deployment — binding
 
 **A finished change is a change that is live** — or one explicitly reported as
